@@ -31,6 +31,6 @@
   "dependencies": {
     "basic-ftp": "^4.6.6",
     "findit": "^2.0.0",
-    "ssh2-sftp-client": "^12.1.1"
+    "ssh2-sftp-client": "^13.0.1"
   }
 }
